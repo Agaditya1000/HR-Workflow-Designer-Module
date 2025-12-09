@@ -241,10 +241,6 @@ Potential features to add:
 
 This project is provided as-is for demonstration purposes.
 
-## 🤝 Contributing
-
-This is a complete project template. Feel free to extend it with additional features or integrations.
-
 ---
 
 **Built with ❤️ using React, React Flow, and TypeScript**
